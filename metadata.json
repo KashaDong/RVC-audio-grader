@@ -1,0 +1,7 @@
+{
+  "name": "RVC Audio Grader Pro",
+  "description": "A production-grade audio segmentation and quality grading tool for RVC dataset preparation. Features energy-based VAD, high-frequency texture analysis, and pitch stability scoring.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

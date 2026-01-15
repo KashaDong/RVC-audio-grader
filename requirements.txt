@@ -1,0 +1,7 @@
+
+numpy>=1.22.0
+librosa>=0.9.1
+pandas>=1.4.0
+pyworld>=0.3.0
+soundfile>=0.10.3
+scipy>=1.8.0
